@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Streamlit app",
+			"type": "shell",
+			"command": "cd ai-assistant-comparison; .\\.venv\\Scripts\\python.exe -m streamlit run app.py --server.headless=true --server.port=8501 --browser.gatherUsageStats=false",
+			"isBackground": true,
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "build"
+		}
+	]
+}

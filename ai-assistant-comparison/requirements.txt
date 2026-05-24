@@ -1,0 +1,12 @@
+streamlit>=1.25.0
+transformers>=4.35.0
+torch>=2.0.0
+accelerate
+sentencepiece
+openai
+python-dotenv
+langchain
+tqdm
+requests
+protobuf
+huggingface-hub
